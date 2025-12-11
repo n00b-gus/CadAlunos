@@ -1,0 +1,11 @@
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\bin\Debug\CadAlunos.exe.config
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\bin\Debug\CadAlunos.exe
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\bin\Debug\CadAlunos.pdb
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\obj\Debug\CadAlunos.csproj.AssemblyReference.cache
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\obj\Debug\CadAlunos.CadAlunos.resources
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\obj\Debug\CadAlunos.Properties.Resources.resources
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\obj\Debug\CadAlunos.csproj.GenerateResource.cache
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\obj\Debug\CadAlunos.csproj.CoreCompileInputs.cache
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\obj\Debug\CadAlunos.exe
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\obj\Debug\CadAlunos.pdb
+C:\Users\Gustavo\Desktop\Visual Studio\2° Semestre\Programação Orientada a Objetos\CadAluno(Validações)\CadAlunos\CadAlunos\obj\Debug\CadAlunos.exe.config
